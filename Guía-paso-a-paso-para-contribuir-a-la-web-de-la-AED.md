@@ -8,9 +8,9 @@
 
 3. Clona a tu máquina local la rama *dev* del fork de tu cuenta:
 ```
-$ git clone -b dev https://github.com/*{tuCuenta}*/AED.git
+$ git clone -b dev https://github.com/tuCuenta/AED.git
 ```
-4. Añade el repo de la AED como remoto con el nombre **upstream**
+4. Añade el repo de la AED como remoto con el nombre **_upstream_**:
 ```
 $ cd AED
 $(dev) git remote add upstream https://github.com/AsociacionDrupalES/AED
@@ -21,7 +21,7 @@ De manera que la estructura de repos quedaría así:
 
 ### Cómo contribuir a un issue
 
-1. Busca algún issue abierto al que quieras contribuir con tu parche, o bien crea uno nuevo con algún error en la web que hayas detectado. Antes de abrir un nuevo issue, asegúrate que no hay ninguno abierto igual o relacionado.
+1. Busca algún issue abierto al que quieras contribuir con un parche, o bien crea uno nuevo con algún error en la web que hayas detectado. Antes de abrir un nuevo issue, asegúrate que no hay ninguno abierto igual o relacionado.
 
 
 2. Antes de hacer ningún cambio, sincroniza tus repos local y remoto para incorporar
@@ -49,7 +49,7 @@ $ git push origin myIssue
 6. Crea un pull request desde el repo de la AED. Al crearlo, no olvides pinchar en
 *compare across forks* para que aparezcan las ramas del fork de tu cuenta en los desplegables.
 
-⋅⋅⋅** MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
+** MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
 
 ![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
 
