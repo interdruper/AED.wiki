@@ -1,6 +1,6 @@
 ## Pasos preliminares: preparación del repo local
 
-1. Debes tener una cuenta abierta en [Github](https://github.com/).
+1. Debes tener una cuenta abierta en [Github](https://github.com/). Loguéate a tu cuenta.
 
 2. Accede al repo de la AED en Github [https://github.com/AsociacionDrupalES/AED](https://github.com/AsociacionDrupalES/AED) y haz un fork a tu cuenta:
 
@@ -61,3 +61,5 @@ git push origin --delete myIssue
 ```
 
 **¡Y ya está! Ahora a por el próximo issue... :)**
+
+(_Y perdonand por el spanglish..._)
