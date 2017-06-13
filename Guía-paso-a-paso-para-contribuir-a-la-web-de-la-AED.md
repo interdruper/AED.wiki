@@ -23,37 +23,40 @@ De manera que la estructura de repos quedaría así:
 
 1. Busca algún issue abierto al que quieras contribuir con tu parche, o bien crea uno nuevo con algún error en la web que hayas detectado. Antes de abrir un nuevo issue, asegúrate que no hay ninguno abierto igual o relacionado.
 
-2. Crea un sub-rama para la issue en tu rama *dev* local:
+
+2. Antes de hacer ningún cambio, sincroniza tus repos local y remoto para incorporar
+hasta el último commit en la rama dev del repo de la AED (mainstream):
+```
+$(dev) git pull upstream dev
+$(dev) git push origin dev
+```
+
+3. Crea un sub-rama para la issue en tu rama *dev* local:
 ```
 $(dev) git checkout -b myIssue dev
 ```
 
-3. Haz los cambios que desees en los ficheros fuente y comitéalos:
+4. Haz los cambios que desees en los ficheros fuente y comitéalos:
 ```
 $ git commit -am "Your message"
 ```
 
-4. Haz *push* a tu repo remoto en Github (el que has forkeado)
+5. Haz *push* a tu repo remoto en Github (el que has forkeado)
 ```
-$ git push origin myFeature
+$ git push origin myIssue
 ```
 
-5. Crea un pull request desde el repo de la AED. Al crearlo, no olvides pinchar en
+6. Crea un pull request desde el repo de la AED. Al crearlo, no olvides pinchar en
 *compare across forks* para que aparezcan las ramas del fork de tu cuenta en los desplegables.
 
 ⋅⋅⋅** MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
 
 ![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
 
-7.Limpieza tras la aceptación de tu pull request:
-  * you should update your local clone by using
-      git pull upstream dev
-  * delete the feature branch (because the changes are already in the dev branch)
-      git branch -d <myIssue>
-  * update the dev branch in your forked repository
-      git push origin dev
-  * push the deletion of the feature branch to your GitHub repository
-      git push -d <myIssue>
+7. *Tras la aceptación de tu pull request*, borra la rama *myIssue* en tu repo local y remoto:
+```
+git branch -d myIssue
+git push origin --delete myIssue
+```
 
-8.Cuando quieras sincronizar el mainstream con tu remoto:
-     git pull upstream dev && git push origin dev
+** ¡Y ya está! Ahora a por el próximo issue... :) **
