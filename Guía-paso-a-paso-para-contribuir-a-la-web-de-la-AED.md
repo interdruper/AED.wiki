@@ -1,10 +1,10 @@
-### Pasos preliminares: preparación del repo local
+## Pasos preliminares: preparación del repo local
 
 1. Debes tener una cuenta abierta en [Github](https://github.com/).
 
 2. Accede al repo de la AED en Github [https://github.com/AsociacionDrupalES/AED](https://github.com/AsociacionDrupalES/AED) y haz un fork a tu cuenta:
 
-![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
+![aed-contribuir-2a](https://user-images.githubusercontent.com/12266539/27069863-ed0256d8-5016-11e7-85c9-78acf486b74a.jpg)
 
 3. Clona a tu máquina local la rama *dev* del fork de tu cuenta:
 ```
@@ -17,9 +17,9 @@ $(dev) git remote add upstream https://github.com/AsociacionDrupalES/AED
 ```
 De manera que la estructura de repos quedaría así:
 
-![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
+![aed-repos](https://user-images.githubusercontent.com/12266539/27069864-ed04f276-5016-11e7-9376-28ea124111dc.jpg)
 
-### Cómo contribuir a un issue
+## Cómo contribuir a un issue
 
 1. Busca algún issue abierto al que quieras contribuir con un parche, o bien crea uno nuevo con algún error en la web que hayas detectado. Antes de abrir un nuevo issue, asegúrate que no hay ninguno abierto igual o relacionado.
 
@@ -46,12 +46,13 @@ $ git commit -am "Your message"
 $ git push origin myIssue
 ```
 
-6. Crea un pull request desde el repo de la AED. Al crearlo, no olvides pinchar en
-*compare across forks* para que aparezcan las ramas del fork de tu cuenta en los desplegables.
+6. Desde el repo de la AED* rea un pull request:
+
+![aed-contribuir-2a](https://user-images.githubusercontent.com/12266539/27069863-ed0256d8-5016-11e7-85c9-78acf486b74a.jpg)
 
 **MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
 
-![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
+![aed-contribuir-2b](https://user-images.githubusercontent.com/12266539/27069862-ecfbcb2e-5016-11e7-866c-cba5badd64c5.jpg)
 
 7. *Tras la aceptación de tu pull request*, borra la rama *myIssue* en tu repo local y remoto:
 ```
