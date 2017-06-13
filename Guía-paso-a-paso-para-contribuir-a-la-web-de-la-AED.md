@@ -49,7 +49,7 @@ $ git push origin myIssue
 6. Crea un pull request desde el repo de la AED. Al crearlo, no olvides pinchar en
 *compare across forks* para que aparezcan las ramas del fork de tu cuenta en los desplegables.
 
-** MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
+**MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
 
 ![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
 
@@ -59,4 +59,4 @@ git branch -d myIssue
 git push origin --delete myIssue
 ```
 
-** ¡Y ya está! Ahora a por el próximo issue... :) **
+**¡Y ya está! Ahora a por el próximo issue... :)**
