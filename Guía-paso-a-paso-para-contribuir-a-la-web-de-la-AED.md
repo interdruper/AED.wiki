@@ -50,7 +50,7 @@ $ git push origin myIssue
 
 ![aed-contribuir-2a](https://user-images.githubusercontent.com/12266539/27069863-ed0256d8-5016-11e7-85c9-78acf486b74a.jpg)
 
-**MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED** 
+**MUY IMPORTANTE: No olvides seleccionar como rama con la que comparar la 'dev' del repo de la AED**. También no olvides asignarte el pull request y sobre todo, *asignar a un reviewer* (al menos a nuestro amigo @capynet)
 
 ![aed-contribuir-2b](https://user-images.githubusercontent.com/12266539/27069862-ecfbcb2e-5016-11e7-866c-cba5badd64c5.jpg)
 
