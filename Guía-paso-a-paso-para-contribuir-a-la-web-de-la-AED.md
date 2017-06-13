@@ -4,7 +4,7 @@
 
 2. Accede al repo de la AED en Github [https://github.com/AsociacionDrupalES/AED](https://github.com/AsociacionDrupalES/AED) y haz un fork a tu cuenta:
 
-![aed-contribuir-2a](https://user-images.githubusercontent.com/12266539/27069863-ed0256d8-5016-11e7-85c9-78acf486b74a.jpg)
+![aed-contribuir-1](https://user-images.githubusercontent.com/12266539/27069861-ecd54da0-5016-11e7-93ba-e9f464597529.jpg)
 
 3. Clona a tu máquina local la rama *dev* del fork de tu cuenta:
 ```
