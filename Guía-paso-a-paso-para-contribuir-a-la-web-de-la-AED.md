@@ -1,4 +1,4 @@
-### Pasos preliminares
+### Pasos preliminares: preparación del repo local
 
 1. Debes tener una cuenta abierta en [Github](https://github.com/).
 
@@ -6,33 +6,34 @@
 
 ![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
 
-3. Clona a local la rama dev del fork de tu cuenta:
+3. Clona a tu máquina local la rama *dev* del fork de tu cuenta:
 ```
-git clone -b dev https://github.com/*{tuCuenta}*/AED.git
+$ git clone -b dev https://github.com/*{tuCuenta}*/AED.git
 ```
 4. Añade el repo de la AED como remoto con el nombre **upstream**
+```
+$ cd AED
+$(dev) git remote add upstream https://github.com/AsociacionDrupalES/AED
+```
+De manera que la estructura de repos quedaría así:
 
-```
-cd AED
-git remote add upstream https://github.com/AsociacionDrupalES/AED
-```
-De manera que la estructura de repos ahora es:
 ![](https://asociaciondrupal.es/sites/default/files/isologo-aed-black-145x41_0.png)
 
 ### Cómo contribuir a un issue
 
 1. Busca algún issue abierto al que quieras contribuir con tu parche, o bien crea uno nuevo con algún error en la web que hayas detectado. Antes de abrir un nuevo issue, asegúrate que no hay ninguno abierto igual o relacionado.
 
-2. Crea un sub-rama para la issue en tu rama dev local:
+2. Crea un sub-rama para la issue en tu rama *dev* local:
 ```
 $(dev) git checkout -b myIssue dev
 ```
+
 3. Haz los cambios que desees en los ficheros fuente y comitéalos:
 ```
 $ git commit -am "Your message"
 ```
 
-4.Haz push al tu repo remoto en Github (el que has forkeado)
+4. Haz *push* a tu repo remoto en Github (el que has forkeado)
 ```
 $ git push origin myFeature
 ```
@@ -54,5 +55,5 @@ $ git push origin myFeature
   * push the deletion of the feature branch to your GitHub repository
       git push -d <myIssue>
 
-8.Cuando quieras sincronizar el mainstram con tu remoto:
+8.Cuando quieras sincronizar el mainstream con tu remoto:
      git pull upstream dev && git push origin dev
