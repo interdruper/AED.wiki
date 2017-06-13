@@ -62,4 +62,4 @@ git push origin --delete myIssue
 
 **¡Y ya está! Ahora a por el próximo issue... :)**
 
-(_Y perdonand por el spanglish..._)
+(_Y perdonand por el spaglish y las patadas al diccionario..._)
